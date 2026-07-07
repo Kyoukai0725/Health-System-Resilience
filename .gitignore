@@ -1,6 +1,6 @@
 # Data and outputs
 processed/
-analysis/
+/analysis/
 NHS e-referral/
 *.csv
 *.csv.gz
