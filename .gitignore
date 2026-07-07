@@ -1,0 +1,41 @@
+# Data and outputs
+processed/
+analysis/
+NHS e-referral/
+*.csv
+*.csv.gz
+*.npz
+*.npy
+*.pt
+*.pth
+*.pdf
+*.png
+*.xlsx
+
+# ASTGCRN artifacts
+ASTGCRN-master/data/*
+!ASTGCRN-master/data/.gitkeep
+ASTGCRN-master/pre-trained/*
+!ASTGCRN-master/pre-trained/.gitkeep
+ASTGCRN-master/log/
+ASTGCRN-master/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Archives
+release/bc2-tfm-github.zip

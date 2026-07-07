@@ -1,0 +1,17 @@
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# Statistics / econometrics
+statsmodels>=0.14.0
+linearmodels>=6.0
+lifelines>=0.27.0
+
+# Networks
+networkx>=3.0
+
+# Deep learning (install torch separately for your platform)
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+configparser>=5.3.0
